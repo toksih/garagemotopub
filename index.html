@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html class="no-js" lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Garage Moto Pub — rock, chope gelado, karaokê e bons encontros no Parque 10, em Manaus."
+    />
+    <meta name="theme-color" content="#0a0908" />
+    <meta name="color-scheme" content="dark" />
+    <script>
+      document.documentElement.classList.remove("no-js");
+      document.documentElement.classList.add("js");
+    </script>
+    <meta property="og:title" content="Garage Moto Pub | Manaus" />
+    <meta
+      property="og:description"
+      content="Seu ponto de encontro para rock, chope gelado e noites memoráveis em Manaus."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/logo-garage-motopub-hd.png" />
+    <link rel="icon" href="assets/logo-garage-192.png" sizes="192x192" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="vendor/bootstrap/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="vendor/bootstrap-icons/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Garage Moto Pub | Rock, chope e bons encontros</title>
+  </head>
+  <body>
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader__mark">
+        <img src="assets/logo-garage-384.jpg" width="384" height="384" alt="" />
+      </div>
+      <div class="preloader__track"><span></span></div>
+      <p>Esquentando os amplificadores</p>
+    </div>
+
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <canvas id="embers" aria-hidden="true"></canvas>
+
+    <header class="site-header navbar navbar-dark" id="topo">
+      <a class="brand navbar-brand m-0" href="#topo" aria-label="Garage Moto Pub — início">
+        <img src="assets/logo-garage-192.png" width="192" height="192" alt="" />
+        <span>Garage <small>Moto Pub</small></span>
+      </a>
+
+      <button
+        class="nav-toggle navbar-toggler shadow-none"
+        type="button"
+        aria-label="Abrir menu"
+        data-menu-toggle
+        aria-controls="site-menu"
+        aria-expanded="false"
+      >
+        <i class="bi bi-list" aria-hidden="true"></i>
+      </button>
+
+      <nav class="desktop-nav site-nav__links" aria-label="Navegação principal">
+        <a class="nav-link" href="#experiencia">Experiência</a>
+        <a class="nav-link" href="#agenda">Horários</a>
+        <a class="nav-link" href="#historia">Nossa história</a>
+        <a class="nav-link" href="#localizacao">Onde estamos</a>
+      </nav>
+
+      <a
+        class="header-cta btn magnetic"
+        href="https://www.instagram.com/garagemotopub/"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <span>Instagram</span><b aria-hidden="true"><i class="bi bi-instagram"></i></b>
+      </a>
+    </header>
+
+    <aside
+      class="site-nav offcanvas offcanvas-end"
+      tabindex="-1"
+      id="site-menu"
+      aria-labelledby="site-menu-title"
+      aria-hidden="true"
+    >
+      <div class="offcanvas-header">
+        <div class="offcanvas-brand">
+          <img src="assets/logo-garage-192.png" width="192" height="192" alt="" />
+          <div>
+            <span class="offcanvas-kicker">Garage Moto Pub</span>
+            <h2 class="offcanvas-title" id="site-menu-title">Para onde vamos?</h2>
+          </div>
+        </div>
+        <button class="menu-close" type="button" data-menu-close aria-label="Fechar menu">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="offcanvas-body">
+        <nav class="site-nav__links site-nav__links--mobile" aria-label="Navegação móvel">
+          <a class="nav-link" href="#experiencia" data-index="01"><span>Experiência</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="nav-link" href="#agenda" data-index="02"><span>Horários</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="nav-link" href="#historia" data-index="03"><span>Nossa história</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="nav-link" href="#localizacao" data-index="04"><span>Onde estamos</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+        </nav>
+        <div class="nav-mobile-meta">
+          <p><i class="bi bi-calendar-week me-2" aria-hidden="true"></i>Terça a domingo · Parque 10</p>
+          <a
+            href="https://chat.whatsapp.com/GpR6V5fKNRuBb3AZFjuteH?mode=gi_t&amp;utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnOr7CSXeU6v7B63HBn6_ehFNLC5GISEM5PNH1fF22_0Hk7WF8cuWb-aaFQmE_aem_kijoctMHnvVjI0DYEyossg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Grupo no WhatsApp
+          </a>
+          <a href="https://www.instagram.com/garagemotopub/">
+            <i class="bi bi-instagram me-2" aria-hidden="true"></i>@garagemotopub
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__wash" aria-hidden="true"></div>
+        <div class="hero__copy">
+          <p class="eyebrow reveal" data-reveal>
+            <span></span> Parque 10 · Manaus, AM
+          </p>
+          <h1 id="hero-title" class="reveal" data-reveal>
+            Seu ponto de encontro
+            <em>tem som alto.</em>
+          </h1>
+          <p class="hero__lead reveal" data-reveal>
+            Rock, chope gelado e aquela energia que faz uma noite comum virar história.
+            Entre, escolha sua música e sinta-se em casa.
+          </p>
+          <div class="hero__actions reveal" data-reveal>
+            <a
+              class="button button--primary btn magnetic"
+              href="https://www.google.com/maps/search/?api=1&query=Garage+Moto+Pub+Rua+Miako+24+Manaus"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>Traçar minha rota</span><b aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></b>
+            </a>
+            <a class="button button--ghost btn magnetic" href="#experiencia">
+              <span>Conhecer o Garage</span><b aria-hidden="true"><i class="bi bi-arrow-down"></i></b>
+            </a>
+          </div>
+          <div class="hero__quick reveal" data-reveal>
+            <div><strong>17h–22h</strong><span>Happy hour</span></div>
+            <div><strong>Rock & voz</strong><span>Ao vivo + karaokê</span></div>
+            <div><strong>Ter–Dom</strong><span>Confira os horários</span></div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-reveal data-parallax>
+          <div class="hero__halo halo--one" aria-hidden="true"></div>
+          <div class="hero__halo halo--two" aria-hidden="true"></div>
+          <div class="hero__logo-wrap">
+            <span class="hero__logo-kicker">Manaus · Amazonas</span>
+            <img
+              class="hero__logo"
+              src="assets/logo-garage-768.jpg"
+              srcset="
+                assets/logo-garage-384.jpg 384w,
+                assets/logo-garage-768.jpg 768w,
+                assets/logo-garage-motopub-hd.png 1254w
+              "
+              sizes="(max-width: 700px) 220px, (max-width: 1040px) 44vw, 520px"
+              width="1254"
+              height="1254"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+              alt="Logo Garage Moto Pub: caveira de capacete entre dois copos de chope"
+            />
+          </div>
+          <div class="floating-tag floating-tag--top">
+            <span class="live-dot"></span> Happy hour todo dia
+          </div>
+          <div class="floating-tag floating-tag--bottom">
+            <b><i class="bi bi-music-note-beamed" aria-hidden="true"></i></b> Sua playlist, seu palco
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#experiencia">
+          <span>Role para sentir o clima</span><i aria-hidden="true"></i>
+        </a>
+      </section>
+
+      <div class="marquee" aria-label="Destaques do Garage Moto Pub">
+        <div class="marquee__track">
+          <span>Rock ao vivo</span><i>✦</i><span>Chope trincando</span><i>✦</i>
+          <span>Karaokê</span><i>✦</i><span>Bons encontros</span><i>✦</i>
+          <span>Rock ao vivo</span><i>✦</i><span>Chope trincando</span><i>✦</i>
+          <span>Karaokê</span><i>✦</i><span>Bons encontros</span><i>✦</i>
+        </div>
+      </div>
+
+      <section class="experience section" id="experiencia">
+        <div class="section-index reveal" data-reveal>
+          <span>01</span><i></i><small>Viva o Garage</small>
+        </div>
+        <div class="section-heading reveal" data-reveal>
+          <div>
+            <p class="eyebrow"><span></span> Uma noite, várias histórias</p>
+            <h2>Do primeiro brinde ao <em>último refrão.</em></h2>
+          </div>
+          <p>
+            Música, drinks e gente de verdade. Escolha o clima da noite — ou deixe a noite escolher
+            por você.
+          </p>
+        </div>
+
+        <div class="experience__cards">
+          <article class="experience-card card reveal tilt-card" data-reveal>
+            <div class="experience-card__top"><span>01</span><i class="badge rounded-pill">AO VIVO</i></div>
+            <div class="experience-card__icon" aria-hidden="true"><i class="bi bi-music-note-beamed"></i></div>
+            <div>
+              <h3>Rock que<br />pede bis</h3>
+              <p>Som ao vivo, clássicos na playlist e a energia certa para cantar junto.</p>
+            </div>
+            <span class="card-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+          </article>
+
+          <article class="experience-card experience-card--accent card reveal tilt-card" data-reveal>
+            <div class="experience-card__top"><span>02</span><i class="badge rounded-pill">17H–22H</i></div>
+            <div class="experience-card__icon" aria-hidden="true"><i class="bi bi-cup-straw"></i></div>
+            <div>
+              <h3>Happy hour<br />sem pressa</h3>
+              <p>Chope gelado, bons coquetéis e aquela mesa que sempre cabe mais um.</p>
+            </div>
+            <span class="card-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+          </article>
+
+          <article class="experience-card card reveal tilt-card" data-reveal>
+            <div class="experience-card__top"><span>03</span><i class="badge rounded-pill">SUA VEZ</i></div>
+            <div class="experience-card__icon" aria-hidden="true"><i class="bi bi-mic-fill"></i></div>
+            <div>
+              <h3>O palco é<br />todo seu</h3>
+              <p>Karaokê, sua playlist e zero julgamento. Aqui, toda voz ganha aplauso.</p>
+            </div>
+            <span class="card-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+          </article>
+        </div>
+      </section>
+
+      <section class="schedule section" id="agenda">
+        <div class="schedule__art" aria-hidden="true">
+          <div class="record">
+            <span></span><span></span><span></span><i></i>
+          </div>
+          <p>OPEN<br />'TIL<br />LATE</p>
+        </div>
+
+        <div class="schedule__content">
+          <div class="section-index reveal" data-reveal>
+            <span>02</span><i></i><small>Quando chegar</small>
+          </div>
+          <div class="reveal" data-reveal>
+            <p class="eyebrow"><span></span> Programe sua noite</p>
+            <h2>Portas abertas.<br /><em>Som ligado.</em></h2>
+          </div>
+
+          <div class="schedule__list reveal" data-reveal>
+            <div><span>Terça e quarta</span><strong>até 00h</strong></div>
+            <div><span>Quinta a sábado</span><strong>17h — 02h</strong></div>
+            <div><span>Domingo</span><strong>16h — 00h</strong></div>
+            <div class="is-closed"><span>Segunda</span><strong>Fechado</strong></div>
+          </div>
+          <p class="schedule__disclaimer reveal" data-reveal>
+            Horários podem mudar em feriados e eventos especiais. Confirme pelo Instagram antes de
+            sair de casa.
+          </p>
+          <a
+            class="text-link reveal"
+            data-reveal
+            href="https://www.instagram.com/garagemotopub/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Ver a programação no Instagram <span><i class="bi bi-instagram" aria-hidden="true"></i></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="history section" id="historia">
+        <div class="history__glow" aria-hidden="true"></div>
+        <div class="section-index reveal" data-reveal>
+          <span>03</span><i></i><small>Como tudo começou</small>
+        </div>
+
+        <div class="history__intro">
+          <div class="history__headline reveal" data-reveal>
+            <p class="eyebrow"><span></span> Nossa história</p>
+            <h2>Uma ideia que nasceu<br /><em>na estrada.</em></h2>
+          </div>
+          <div class="history__copy reveal" data-reveal>
+            <p class="history__lead">
+              Tudo começou em 27 de julho de 2025, quando conheci de verdade o universo do
+              motociclismo. Eu já andava de moto, mas foi nessa época que descobri um novo estilo de
+              vida: a irmandade, a parceria, o respeito pela estrada e as amizades que ela proporciona.
+            </p>
+          </div>
+        </div>
+
+        <div class="founder-feature reveal" data-reveal>
+          <figure class="founder-feature__card tilt-card">
+            <div class="founder-feature__media">
+              <img
+                src="assets/fundador-lucas-laranjeira.jpeg"
+                width="960"
+                height="1280"
+                loading="lazy"
+                decoding="async"
+                alt="Lucas Laranjeira sentado em sua motocicleta"
+              />
+              <span><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i> Desde o primeiro km</span>
+            </div>
+            <figcaption>
+              <small>Idealizador &amp; fundador</small>
+              <h3>Lucas<br />Laranjeira</h3>
+              <p>Da paixão pelo motociclismo nasceu a vontade de criar um ponto de encontro onde todo mundo pudesse se sentir em casa.</p>
+              <div class="founder-feature__signature"><i class="bi bi-quote" aria-hidden="true"></i><span>A estrada aproximou as pessoas. O Garage deu endereço a essa amizade.</span></div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="story-flow">
+          <article class="story-panel reveal" data-reveal>
+            <div class="story-panel__copy">
+              <div class="story-panel__meta"><span>01</span><time datetime="2025-07-27">27 JUL · 2025</time></div>
+              <h3>A irmandade<br />virou inspiração.</h3>
+              <p>
+                Com o tempo, surgiram encontros na casa de amigos, viagens, conversas, partidas de
+                dominó e muitas histórias compartilhadas. Foi aí que nasceu uma ideia: por que não
+                criar um lugar onde todos pudessem viver esse mesmo clima de amizade?
+              </p>
+              <p>
+                Um ambiente onde motociclistas, amigos, casais e famílias pudessem se reunir depois
+                do trabalho, dar boas risadas, conhecer gente nova e aproveitar bons momentos.
+              </p>
+            </div>
+            <figure class="story-panel__image story-panel__image--river tilt-card">
+              <img
+                src="assets/historia-irmandade-rio.jpeg"
+                width="960"
+                height="1280"
+                loading="lazy"
+                decoding="async"
+                alt="Grupo de amigos reunido durante uma viagem à beira do rio"
+              />
+              <figcaption>A irmandade que colocou a ideia na estrada.</figcaption>
+            </figure>
+          </article>
+
+          <article class="story-panel story-panel--birth reveal" data-reveal>
+            <figure class="story-panel__image story-panel__image--wide tilt-card">
+              <img
+                src="assets/historia-familia-na-estrada.jpeg"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                alt="Amigos motociclistas reunidos ao redor de uma mesa durante uma parada"
+              />
+              <figcaption>Da estrada para a mesa. Amizade em cada parada.</figcaption>
+            </figure>
+            <div class="story-panel__copy story-panel__copy--accent">
+              <div class="story-panel__meta"><span>02</span><time datetime="2026-04-03">03 ABR · 2026</time></div>
+              <h3>Nasce o<br />Garage Moto Pub.</h3>
+              <p>Foi assim que, em 3 de abril de 2026, nasceu o Garage Moto Pub.</p>
+              <p>
+                Mais do que um bar, o Garage foi criado para ser um ponto de encontro. Um lugar para
+                assistir aos jogos, reunir os amigos para uma partida de dominó ou sinuca, pedir
+                aquela música que faz parte da sua história e criar novas lembranças.
+              </p>
+            </div>
+          </article>
+
+          <article class="story-community reveal" data-reveal>
+            <div class="story-community__copy">
+              <div class="story-panel__meta"><span>03</span><time datetime="2026">HOJE</time></div>
+              <h3>Uma família<br /><em>em movimento.</em></h3>
+              <div class="story-community__text">
+                <div>
+                  <p>Hoje temos a alegria de receber motociclistas e clientes que se identificam com a nossa proposta e fazem parte dessa família que cresce a cada dia.</p>
+                  <p>E essa é apenas a primeira página da nossa história.</p>
+                </div>
+                <div>
+                  <p>O Garage Moto Pub continua evoluindo, sempre buscando oferecer um ambiente acolhedor, descontraído e cheio de boas experiências, onde cada pessoa que entra se sinta em casa.</p>
+                  <p>Seja bem-vindo ao Garage Moto Pub. A estrada continua… e essa história ainda está só começando.</p>
+                </div>
+              </div>
+            </div>
+            <div class="story-community__photos">
+              <figure class="story-community__photo tilt-card">
+                <img
+                  src="assets/historia-encontro-noturno.jpeg"
+                  width="960"
+                  height="1280"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Motociclistas e amigos reunidos durante um encontro noturno"
+                />
+                <figcaption>Encontros que viraram tradição.</figcaption>
+              </figure>
+              <figure class="story-community__photo tilt-card">
+                <img
+                  src="assets/historia-amigos-garage.jpeg"
+                  width="960"
+                  height="1280"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Amigos celebrando juntos dentro de um bar"
+                />
+                <figcaption>Música, amizade e novas histórias.</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+
+        <div class="manifesto reveal" data-reveal>
+          <p>A estrada continua.</p>
+          <p>Essa história ainda está <em>só começando.</em></p>
+          <span aria-hidden="true">GARAGE · MOTO PUB · MANAUS</span>
+        </div>
+      </section>
+
+      <section class="reviews section" aria-labelledby="reviews-title">
+        <div class="section-index reveal" data-reveal>
+          <span>04</span><i></i><small>Quem vive, recomenda</small>
+        </div>
+        <div class="reviews__heading reveal" data-reveal>
+          <p class="eyebrow"><span></span> Histórias de quem já passou por aqui</p>
+          <h2 id="reviews-title">A melhor propaganda é o <em>brinde depois do show.</em></h2>
+        </div>
+        <div class="reviews__rail">
+          <article class="review-card card reveal" data-reveal>
+            <div class="stars" aria-label="5 estrelas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <blockquote>“Ambiente ótimo, arejado, som ao vivo. Chopp perfeito.”</blockquote>
+            <footer><span>C</span><div><strong>Cliente do Garage</strong><small>Avaliação no Google</small></div></footer>
+          </article>
+          <article class="review-card card reveal" data-reveal>
+            <div class="stars" aria-label="5 estrelas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <blockquote>“Muito rock, comida boa, cerveja geladíssima e um excelente atendimento.”</blockquote>
+            <footer><span>M</span><div><strong>Cliente do Garage</strong><small>Avaliação no Google</small></div></footer>
+          </article>
+          <article class="review-card review-card--outline card reveal" data-reveal>
+            <div class="stars" aria-label="5 estrelas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <blockquote>“Diversão garantida, ótimo atendimento, amigos espetaculares.”</blockquote>
+            <footer><span>G</span><div><strong>Cliente do Garage</strong><small>Avaliação no Google</small></div></footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="location section" id="localizacao">
+        <div class="location__map" aria-hidden="true">
+          <div class="map-grid"></div>
+          <div class="map-road map-road--one"></div>
+          <div class="map-road map-road--two"></div>
+          <div class="map-pin"><span></span><b>Garage</b></div>
+          <div class="map-coordinates">3.083° S · 60.010° W</div>
+        </div>
+        <div class="location__content reveal" data-reveal>
+          <div class="section-index">
+            <span>05</span><i></i><small>Chega junto</small>
+          </div>
+          <p class="eyebrow"><span></span> No coração do Parque 10</p>
+          <h2>O próximo brinde<br /><em>tem endereço.</em></h2>
+          <address>
+            <span>Rua Miako, 24</span>
+            Parque 10 de Novembro<br />Manaus — AM, 69054-666
+          </address>
+          <div class="location__actions">
+            <a
+              class="button button--primary btn magnetic"
+              href="https://www.google.com/maps/search/?api=1&query=Garage+Moto+Pub+Rua+Miako+24+Manaus"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>Abrir no Google Maps</span><b aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></b>
+            </a>
+            <a
+              class="button button--ghost btn magnetic"
+              href="https://chat.whatsapp.com/GpR6V5fKNRuBb3AZFjuteH?mode=gi_t&amp;utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnOr7CSXeU6v7B63HBn6_ehFNLC5GISEM5PNH1fF22_0Hk7WF8cuWb-aaFQmE_aem_kijoctMHnvVjI0DYEyossg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Entrar no grupo</span><b aria-hidden="true"><i class="bi bi-whatsapp"></i></b>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer__top">
+        <div>
+          <p>Pronto para uma noite diferente?</p>
+          <h2>Então a gente se vê <em>no Garage.</em></h2>
+        </div>
+        <a
+          class="footer__circle magnetic"
+          href="https://www.instagram.com/garagemotopub/"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Seguir o Garage Moto Pub no Instagram"
+        >
+          <span><i class="bi bi-instagram me-2" aria-hidden="true"></i>Siga<br />@garagemotopub</span><b><i class="bi bi-arrow-up-right"></i></b>
+        </a>
+      </div>
+      <div class="footer__bottom">
+        <a class="brand" href="#topo">
+          <img
+            src="assets/logo-garage-192.png"
+            width="192"
+            height="192"
+            loading="lazy"
+            decoding="async"
+            alt=""
+          />
+          <span>Garage <small>Moto Pub</small></span>
+        </a>
+        <p>© <span id="year"></span> Garage Moto Pub. Todos os direitos reservados.</p>
+        <a href="#topo">Voltar ao topo <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+      </div>
+    </footer>
+
+    <nav class="mobile-dock" aria-label="Ações rápidas">
+      <a
+        class="mobile-dock__route"
+        href="https://www.google.com/maps/search/?api=1&query=Garage+Moto+Pub+Rua+Miako+24+Manaus"
+        target="_blank"
+        rel="noreferrer"
+      ><span>Como chegar</span><b aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></b></a>
+      <a
+        href="https://chat.whatsapp.com/GpR6V5fKNRuBb3AZFjuteH?mode=gi_t&amp;utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnOr7CSXeU6v7B63HBn6_ehFNLC5GISEM5PNH1fF22_0Hk7WF8cuWb-aaFQmE_aem_kijoctMHnvVjI0DYEyossg"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Entrar no grupo do WhatsApp do Garage Moto Pub"
+      >
+        <span>WhatsApp</span><b aria-hidden="true"><i class="bi bi-whatsapp"></i></b>
+      </a>
+      <a
+        href="https://www.instagram.com/garagemotopub/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Abrir Instagram do Garage Moto Pub"
+      ><span>Insta</span><b aria-hidden="true"><i class="bi bi-instagram"></i></b></a>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>
